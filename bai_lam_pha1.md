@@ -3,7 +3,7 @@
 - **Mã đề:** 11
 - **Họ tên:** Pham Quốc Đạt
 - **Lớp:**CNTT1
-- **Link repository:**
+- **Link repository:**https://github.com/datquoc200017-ops/HN-K26-CNTT1_GDWeb_H01/blob/main/
 - **Hệ điều hành (Windows/macOS):**Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
